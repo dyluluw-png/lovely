@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine Invitation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+
+    <!-- HALAMAN 1: UNDANGAN VALENTINE -->
+    <section id="page1" class="page active">
+      <div class="invite-card">
+        <span class="badge">Valentine's Day Invitation</span>
+        <div class="heart-icon">💗</div>
+        <h1>Will You Be My Valentine?</h1>
+        <p class="invite-text">
+          Aku mengundang kamu untuk menghabiskan waktu santai bareng di hari Valentine.
+          Semoga harinya penuh cerita seru dan suasana yang hangat.
+        </p>
+
+        <div class="details-box">
+          <div class="detail-item">
+            <span class="label">Hari / Tanggal</span>
+            <span class="value">14 Februari</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Waktu</span>
+            <span class="value">16.00 WIB - Selesai</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Lokasi</span>
+            <span class="value">[Isi Tempat / Kafe]</span>
+          </div>
+        </div>
+
+        <div class="rsvp-buttons">
+          <button id="yesBtn" class="btn-primary">Aku Ikut & Lanjut →</button>
+          <button id="maybeBtn" class="btn-secondary">Kabari Nanti</button>
+        </div>
+
+        <p id="rsvpReply" class="rsvp-reply hidden"></p>
+      </div>
+    </section>
+
+    <!-- HALAMAN 2: 3 SLIDE FOTO & KATA-KATA MANIS -->
+    <section id="page2" class="page">
+      <div class="container">
+        <span class="badge">Sweet Memories</span>
+        <h2>3 Momen Favorit</h2>
+
+        <div class="slider">
+          <div class="slide active">
+            <img src="foto1.jpg" alt="Foto kenangan 1" class="slide-img" />
+            <p class="caption">
+              "Salah satu momen paling berkesan saat kita jalan bareng dan ngobrol panjang tanpa terasa waktu berjalan."
+            </p>
+          </div>
+
+          <div class="slide">
+            <img src="foto2.jpg" alt="Foto kenangan 2" class="slide-img" />
+            <p class="caption">
+              "Terima kasih sudah selalu bikin suasana jadi lebih ringan dan menyenangkan setiap kali kita bertemu."
+            </p>
+          </div>
+
+          <div class="slide">
+            <img src="foto3.jpg" alt="Foto kenangan 3" class="slide-img" />
+            <p class="caption">
+              "Semoga masih ada banyak foto baru dan cerita seru lainnya yang bisa kita kumpulkan ke depannya."
+            </p>
+          </div>
+
+          <div class="slider-controls">
+            <button id="prevSlide" class="nav-btn">❮</button>
+            <div class="slide-dots" id="slideDots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+              <span class="dot" data-index="2"></span>
+            </div>
+            <button id="nextSlide" class="nav-btn">❯</button>
+          </div>
+        </div>
+
+        <div class="page-nav">
+          <button class="btn-secondary" data-go="page1">← Kembali</button>
+          <button class="btn-primary" data-go="page3">Buka Kado →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 3: KOTAK KADO -->
+    <section id="page3" class="page">
+      <div class="container">
+        <h2>Pesan Tambahan di Kotak Kado</h2>
+        <p class="gift-subtitle">Tekan kotak kadonya untuk melihat isinya</p>
+
+        <button id="giftBox" class="gift-box" aria-label="Buka kotak kado">
+          <span class="gift-lid"></span>
+          <span class="gift-body"></span>
+          <span class="gift-ribbon-v"></span>
+          <span class="gift-ribbon-h"></span>
+        </button>
+
+        <div id="giftMessage" class="gift-message hidden">
+          <h3>Catatan Kecil untukmu 🌸</h3>
+          <p>
+            Terima kasih sudah meluangkan waktu membaca undangan sederhana ini.
+            Selamat Hari Valentine, semoga hari-harimu selalu dipenuhi hal-hal baik!
+          </p>
+        </div>
+
+        <div class="page-nav">
+          <button class="btn-secondary" data-go="page2">← Kembali ke Foto</button>
+          <button class="btn-primary" data-go="page1">Ke Awal</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+    <!-- HALAMAN 2: 3 SLIDE FOTO & KATA-KATA MANIS -->
+    <section id="page2" class="page">
+      <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+      <div class="container">
+        ...
